@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>قلوب تنزف</title>
+  <style>
+    :root {
+      --bg-color: #121212;
+      --text-color: #f2f2f2;
+      --header-bg: #1e1e1e;
+      --card-bg: #1e1e1e;
+      --accent: #ff4d4d;
+    }
+
+    body.light {
+      --bg-color: #ffffff;
+      --text-color: #000000;
+      --header-bg: #f1f1f1;
+      --card-bg: #fafafa;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      transition: 0.3s;
+    }
+
+    header {
+      background-color: var(--header-bg);
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      background-color: var(--card-bg);
+      padding: 10px 20px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: var(--text-color);
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .toggle-btn {
+      background-color: var(--accent);
+      color: #fff;
+      padding: 5px 10px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    section {
+      padding: 30px;
+    }
+
+    .quote, form, .login-box {
+      background-color: var(--card-bg);
+      padding: 15px;
+      margin: 10px 0;
+      border-left: 5px solid var(--accent);
+      border-radius: 5px;
+    }
+
+    .gallery img {
+      width: 100%;
+      max-width: 300px;
+      margin: 10px;
+      border-radius: 10px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      background-color: #2c2c2c;
+      color: #fff;
+      border: none;
+    }
+
+    body.light input, 
+    body.light textarea {
+      background-color: #eaeaea;
+      color: #000;
+    }
+
+    button {
+      background-color: var(--accent);
+      color: white;
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      background-color: var(--header-bg);
+      padding: 15px;
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    .social-links {
+      margin-top: 10px;
+    }
+
+    .social-links a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: var(--text-color);
+    }
+
+    .social-links a:hover {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  🩸💔 قلوب تنزف 💔🩸
+</header>
+
+<nav>
+  <div class="nav-links">
+    <a href="#home">الرئيسية</a>
+    <a href="#about">عن الصفحة</a>
+    <a href="#quotes">اقتباسات</a>
+    <a href="#gallery">صور</a>
+    <a href="#contact">فضفض</a>
+    <a href="#login">تسجيل دخول</a>
+  </div>
+  <button class="toggle-btn" onclick="toggleTheme()">تبديل الوضع</button>
+</nav>
+
+<section id="home">
+  <h2>أهلًا بك في قلوب تنزف</h2>
+  <p>هنا نكتب وجعنا... نهمس بما لا يُقال، ونشارك شعور من اختنق بالحزن.</p>
+</section>
+
+<section id="about">
+  <h2>عن الصفحة</h2>
+  <p>أنشأنا "قلوب تنزف" لنكون صوتًا لمن يتألّم في صمت، ولنمنح القلوب المجروحة متنفسًا.</p>
+</section>
+
+<section id="quotes">
+  <h2>اقتباسات حزينة</h2>
+  <div class="quote">"وحدي أتحمّل كل شيء... ولا أحد يشعر بي."</div>
+  <div class="quote">"كأن قلبي يُمزّق بصمت، ولا أحد يسمع الصدى."</div>
+  <div class="quote">"ابتسامتي؟ مجرد قناع يُخفي دمارًا داخليًا."</div>
+</section>
+
+<section id="gallery">
+  <h2>صور معبّرة</h2>
+  <div class="gallery">
+    <img src="https://i.imgur.com/2pJ2bYv.jpg" alt="صورة حزينة 1">
+    <img src="https://i.imgur.com/WiGjmfV.jpg" alt="صورة حزينة 2">
+    <img src="https://i.imgur.com/G3oTKgf.jpg" alt="صورة حزينة 3">
+  </div>
+</section>
+
+<section id="contact">
+  <h2>فضفض معانا</h2>
+  <form>
+    <input type="text" placeholder="اسمك (اختياري)">
+    <textarea rows="5" placeholder="اكتب اللي بخاطرك..."></textarea>
+    <button type="submit">أرسل</button>
+  </form>
+</section>
+
+<section id="login">
+  <h2>تسجيل الدخول</h2>
+  <div class="login-box">
+    <input type="email" placeholder="البريد الإلكتروني">
+    <input type="password" placeholder="كلمة المرور">
+    <button>تسجيل الدخول</button>
+    <p>أو سجّل عبر:</p>
+    <div class="social-links">
+      <a href="https://www.facebook.com" target="_blank">فيس بوك</a> |
+      <a href="https://www.instagram.com" target="_blank">إنستغرام</a> |
+      <a href="https://www.tiktok.com" target="_blank">تيك توك</a> |
+      <a href="https://www.youtube.com" target="_blank">يوتيوب</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 قلوب تنزف — كل الحقوق محفوظة
+</footer>
+
+<script>
+  function toggleTheme() {
+    document.body.classList.toggle('light');
+  }
+</script>
+
+</body>
+</html>
